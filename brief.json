@@ -1,0 +1,23 @@
+{
+  "nome": "Dra. Priscila Lima Machado · Biomédica Esteta",
+  "slug": "dra-priscila-lima-machado",
+  "negocio": "Biomédica esteta, cofundadora da Plenità Clínica & Spa (com Patricia Tomasini)",
+  "publico": "Mulheres que buscam resultado natural · Hortolândia, SP",
+  "identidade": {
+    "cores": { "fundo": "#f6f0e8", "texto": "#2f1530", "acento": "#6e2463", "magenta": "#a12a72", "ouro": "#b8955a", "salvia": "#6f8460" },
+    "fontes": { "titulo": "Cormorant Garamond", "texto": "Figtree", "assinatura": "Pinyon Script" },
+    "clima": ["elegante", "acolhedor", "beleza natural"],
+    "tema": "claro"
+  },
+  "logo": "fonte/logo-original.png",
+  "copy": {
+    "frases": ["Sua beleza já existe", "Ciência, técnica e cuidado", "Realce, sem perder quem você é", "Agende sua avaliação"],
+    "depoimentos_reais": []
+  },
+  "whatsapp": { "numero": "5511973987449", "mensagem": "Olá, Dra. Priscila! Vim pelo site e gostaria de agendar uma avaliação." },
+  "instagram": "@bemestarplenita",
+  "endereco": "Rua Rio da Prata, 100, Jardim Interlagos, Hortolândia - SP",
+  "email_contato": "",
+  "secoes": ["abertura", "sobre", "tratamentos", "como funciona", "a plenità", "trabalhe conosco", "agendamento"],
+  "pendencias": ["e-mail do formulário", "lista completa de tratamentos", "fotos profissionais reais da Dra. Priscila e da clínica", "logo em alta resolução (PNG transparente ou SVG)"]
+}

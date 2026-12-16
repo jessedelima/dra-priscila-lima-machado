@@ -1,0 +1,31 @@
+SITE · DRA. PRISCILA LIMA MACHADO (Plenità Clínica & Spa)
+
+PASTAS
+  site/              O site pronto. É esta pasta que vai para a hospedagem.
+    index.html       Textos e seções
+    estilo.css       Cores, fontes e visual
+    config.js        WhatsApp, e-mail do formulário e frames do vídeo
+    app.js           Vídeo na rolagem, formulários e botão do WhatsApp
+    assets/logo.png  Logo da Plenità (fundo transparente)
+    assets/frames/   Vídeo fatiado em 160 quadros (computador e celular)
+    assets/img/      Imagens das seções
+  fonte/             Arquivos originais (vídeo, logo original, quadros extraídos)
+  brief.json         Resumo do projeto e pendências
+
+VER NO COMPUTADOR
+  Na pasta site/, rode:  python -m http.server 4173
+  Abra:  http://localhost:4173
+
+FORMULÁRIOS (Agendamento e Trabalhe conosco)
+  Sem e-mail configurado, os formulários abrem o WhatsApp (11) 97398-7449
+  com a mensagem já preenchida.
+  Para receber por e-mail: em site/config.js, coloque o endereço em  email: ""
+  No primeiro envio, o FormSubmit manda um e-mail de ativação.
+  É só clicar em "Activate" uma vez.
+
+PENDÊNCIAS
+  - E-mail que recebe os formulários
+  - Lista completa de tratamentos (hoje: toxina botulínica, Lavieen, Zyon LED,
+    faciais, corporais, pós-operatório)
+  - Fotos profissionais reais da Dra. Priscila e da clínica
+  - Logo em alta resolução (o arquivo atual é pequeno)
