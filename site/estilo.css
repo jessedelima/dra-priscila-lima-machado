@@ -414,3 +414,9 @@ h3 { font-family: var(--fonte-titulo); color: var(--ameixa); font-weight: 500; }
   .topo { padding-left: 12px; padding-right: 12px; }
   .menu-botao { margin-left: 0; }
 }
+
+/* Fim da página no celular: só o respiro mínimo abaixo do rodapé
+   (o WhatsApp flutuante se recolhe quando o rodapé aparece, ver app.js) */
+@media (max-width: 600px) {
+  .rodape { padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+}

@@ -140,6 +140,9 @@
   const formsNaTela = new Set();
   const ioForm = new IntersectionObserver((es) => { es.forEach((e) => e.isIntersecting ? formsNaTela.add(e.target) : formsNaTela.delete(e.target)); formNaTela = formsNaTela.size > 0; aoRolar(); });
   document.querySelectorAll(".form button[type=submit]").forEach((b) => ioForm.observe(b));
+  // Também se recolhe quando o rodapé aparece: assim nunca cobre o rodapé e não precisa sobrar espaço vazio no fim da página
+  const rodapePainel = document.querySelector(".rodape-painel");
+  rodapePainel && ioForm.observe(rodapePainel);
   addEventListener("scroll", aoRolar, { passive: true });
   aoRolar();
 
