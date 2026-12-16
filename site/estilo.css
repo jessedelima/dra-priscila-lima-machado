@@ -333,3 +333,30 @@ h3 { font-family: var(--fonte-titulo); color: var(--ameixa); font-weight: 500; }
     linear-gradient(to top, rgb(246 240 232 / .85) 0%, rgb(246 240 232 / .45) 28%, transparent 50%),
     linear-gradient(to bottom, rgb(246 240 232 / .5), transparent 18%);
 }
+
+/* ── Ajustes finos para celular e tablet ───────────────────────────────── */
+@media (max-width: 860px) {
+  .secao { padding: 72px var(--gutter); }
+  .painel { padding: 28px 24px; }
+  .momento, .momento--direita, .momento--centro { bottom: calc(9vh + env(safe-area-inset-bottom)); }
+}
+@media (max-width: 600px) {
+  .titulo-abertura { font-size: clamp(42px, 12vw, 56px); }
+  .momento .destaque { font-size: clamp(26px, 7.4vw, 34px); }
+  .momento .apoio { font-size: 17px; }
+  .acoes { flex-direction: column; }
+  .acoes .botao, .form .botao, .momento .botao { width: 100%; }
+  .momento--centro .botao { max-width: 320px; }
+  /* Rodapé centralizado e livre do botão do WhatsApp */
+  .rodape { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+  .rodape-painel { flex-direction: column; text-align: center; padding: 28px 22px; gap: 16px; }
+  .rodape-info { min-width: 0; justify-items: center; }
+  .rodape-redes { justify-content: center; }
+  .rodape-redes a { width: 46px; height: 46px; }
+}
+@media (max-width: 380px) {
+  .topo { padding: 12px 14px; gap: 10px; }
+  .marca-logo, .topo.rolou .marca-logo { height: 40px; }
+  .menu { gap: 10px; }
+  .menu-cta { padding: 8px 12px; font-size: 13px; letter-spacing: .01em; }
+}
