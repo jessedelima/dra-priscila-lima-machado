@@ -107,6 +107,28 @@
     mover();
   }
 
+  /* ── Menu sanduíche (celular) ─────────────────────────────────────────── */
+  const menuBotao = document.querySelector(".menu-botao");
+  const menuPainel = document.getElementById("menu-celular");
+  const menuFundo = document.querySelector(".menu-fundo");
+  if (menuBotao && menuPainel) {
+    const abrirMenu = (abrir) => {
+      menuBotao.setAttribute("aria-expanded", String(abrir));
+      menuBotao.setAttribute("aria-label", abrir ? "Fechar menu" : "Abrir menu");
+      menuPainel.hidden = !abrir;
+      if (menuFundo) menuFundo.hidden = !abrir;
+      document.body.classList.toggle("menu-aberto", abrir);
+    };
+    menuBotao.addEventListener("click", () => abrirMenu(menuBotao.getAttribute("aria-expanded") !== "true"));
+    // Ao tocar num link, fecha o painel; o navegador segue o link e rola até a seção
+    menuPainel.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => abrirMenu(false)));
+    menuFundo && menuFundo.addEventListener("click", () => abrirMenu(false));
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && menuBotao.getAttribute("aria-expanded") === "true") { abrirMenu(false); menuBotao.focus(); }
+    });
+    matchMedia("(min-width: 861px)").addEventListener("change", (m) => m.matches && abrirMenu(false));
+  }
+
   /* ── Topo, revelar e ano ──────────────────────────────────────────────── */
   const topo = document.querySelector(".topo");
   const whats = document.querySelector(".whats");

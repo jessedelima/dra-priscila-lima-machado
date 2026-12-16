@@ -360,3 +360,45 @@ h3 { font-family: var(--fonte-titulo); color: var(--ameixa); font-weight: 500; }
   .menu { gap: 10px; }
   .menu-cta { padding: 8px 12px; font-size: 13px; letter-spacing: .01em; }
 }
+
+/* ── Menu sanduíche (celular e tablet até 860px) ───────────────────────── */
+.menu-botao, .menu-painel, .menu-fundo { display: none; }
+@media (max-width: 860px) {
+  .menu a:not(.menu-cta):not(.menu-insta) { display: none; }
+  .menu a.menu-insta { display: inline-flex; }
+  .menu { gap: 14px; margin-left: auto; }
+  .menu-botao {
+    display: inline-flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px;
+    width: 44px; height: 44px; flex: none; margin-left: -4px; padding: 0; cursor: pointer;
+    background: rgb(251 247 241 / .7); border: 1px solid var(--ameixa); border-radius: 50%; color: var(--ameixa);
+  }
+  .menu-botao span { display: block; width: 18px; height: 1.6px; border-radius: 2px; background: currentColor; transition: transform .35s var(--ease), opacity .25s; }
+  .menu-botao[aria-expanded="true"] span:nth-child(1) { transform: translateY(6.6px) rotate(45deg); }
+  .menu-botao[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .menu-botao[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6.6px) rotate(-45deg); }
+  .menu-botao:focus-visible { outline: 2px solid var(--magenta); outline-offset: 3px; }
+
+  .menu-painel:not([hidden]) {
+    display: grid; position: absolute; top: calc(100% + 8px); left: var(--gutter); right: var(--gutter);
+    max-height: calc(100svh - 120px); overflow-y: auto;
+    padding: 10px 22px; background: var(--fundo); border: 1px solid var(--linha); border-radius: var(--raio);
+    box-shadow: 0 30px 70px -30px rgb(47 21 48 / .45);
+    animation: menu-entra .35s var(--ease);
+  }
+  .menu-painel a {
+    display: block; padding: 16px 4px; text-decoration: none;
+    font-family: var(--fonte-titulo); font-size: 24px; color: var(--ameixa);
+  }
+  .menu-painel a + a { border-top: 1px solid var(--linha); }
+  .menu-painel a:active, .menu-painel a:focus-visible { color: var(--magenta); }
+  .menu-fundo:not([hidden]) { display: block; position: fixed; inset: 0; z-index: 70; background: rgb(47 21 48 / .25); }
+
+  /* Menu aberto: topo acima de tudo e WhatsApp recolhido para não cobrir o painel */
+  .menu-aberto .topo { z-index: 80; background: rgb(246 240 232 / .92); }
+  .menu-aberto .whats { transform: scale(0); pointer-events: none; }
+}
+@keyframes menu-entra { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+@media (max-width: 380px) {
+  .menu-botao { width: 40px; height: 40px; }
+  .menu-insta svg { width: 17px; height: 17px; }
+}
