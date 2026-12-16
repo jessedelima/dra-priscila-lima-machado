@@ -402,3 +402,15 @@ h3 { font-family: var(--fonte-titulo); color: var(--ameixa); font-weight: 500; }
   .menu-botao { width: 40px; height: 40px; }
   .menu-insta svg { width: 17px; height: 17px; }
 }
+
+/* Logo do topo ~25% maior no celular e tablet (computador inalterado) */
+@media (max-width: 860px) {
+  .marca-logo, .topo.rolou .marca-logo { height: 58px; }
+}
+@media (max-width: 380px) {
+  .marca-logo, .topo.rolou .marca-logo { height: 50px; }
+}
+@media (max-width: 380px) {
+  .topo { padding-left: 12px; padding-right: 12px; }
+  .menu-botao { margin-left: 0; }
+}
