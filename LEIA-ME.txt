@@ -25,7 +25,7 @@ FORMULÁRIOS (Agendamento e Trabalhe conosco)
 
 PENDÊNCIAS
   - Ativar o FormSubmit: no primeiro envio, clicar em "Activate" no e-mail enviado a plenitacc@gmail.com
-  - Lista completa de tratamentos (hoje: toxina botulínica, Lavieen, Zyon LED,
+  - Lista completa de tratamentos (hoje: toxina botulínica, Lavieen, Zyon LED, Head Spa, manicure e pedicure, cabeleireira,
     faciais, corporais, pós-operatório)
   - Fotos profissionais reais da Dra. Priscila e da clínica
   - Logo em alta resolução (o arquivo atual é pequeno)

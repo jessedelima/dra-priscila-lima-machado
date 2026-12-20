@@ -272,6 +272,8 @@ h3 { font-family: var(--fonte-titulo); color: var(--ameixa); font-weight: 500; }
 .cartao--destaque .cartao-num { color: #e3c891; }
 .cartao-num { display: block; font-family: var(--fonte-titulo); font-style: italic; color: var(--ouro); font-size: 22px; margin-bottom: 10px; }
 @media (max-width: 980px) { .cartoes { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cartao--destaque { grid-row: auto; grid-column: 1 / -1; } }
+.cartao--largo { grid-column: 1 / -1; }
+@media (max-width: 980px) { .cartao--largo { grid-column: auto; } }
 @media (max-width: 600px) { .cartoes { grid-template-columns: 1fr; } }
 
 .passos li::before { color: var(--magenta); }
