@@ -14,10 +14,10 @@
     "frases": ["Sua beleza já existe", "Ciência, técnica e cuidado", "Realce, sem perder quem você é", "Agende sua avaliação"],
     "depoimentos_reais": []
   },
-  "whatsapp": { "numero": "5511973987449", "mensagem": "Olá, Dra. Priscila! Vim pelo site e gostaria de agendar uma avaliação." },
+  "whatsapp": { "numero": "5519990023838", "mensagem": "Olá, Dra. Priscila! Vim pelo site e gostaria de agendar uma avaliação." },
   "instagram": "@bemestarplenita",
-  "endereco": "Rua Rio da Prata, 100, Jardim Interlagos, Hortolândia - SP",
-  "email_contato": "",
+  "endereco": "Rua José Pedro Muller, nº 20, Jardim Santana, Hortolândia - SP, CEP 13184-544",
+  "email_contato": "plenitacc@gmail.com",
   "secoes": ["abertura", "sobre", "tratamentos", "como funciona", "a plenità", "trabalhe conosco", "agendamento"],
-  "pendencias": ["e-mail do formulário", "lista completa de tratamentos", "fotos profissionais reais da Dra. Priscila e da clínica", "logo em alta resolução (PNG transparente ou SVG)"]
+  "pendencias": ["ativação do FormSubmit (clicar em Activate no e-mail recebido)", "lista completa de tratamentos", "fotos profissionais reais da Dra. Priscila e da clínica", "logo em alta resolução (PNG transparente ou SVG)"]
 }

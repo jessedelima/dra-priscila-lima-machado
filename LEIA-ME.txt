@@ -17,14 +17,14 @@ VER NO COMPUTADOR
   Abra:  http://localhost:4173
 
 FORMULÁRIOS (Agendamento e Trabalhe conosco)
-  Sem e-mail configurado, os formulários abrem o WhatsApp (11) 97398-7449
+  Os formulários enviam para plenitacc@gmail.com (se o e-mail for esvaziado em config.js, abrem o WhatsApp 19 99002-3838)
   com a mensagem já preenchida.
-  Para receber por e-mail: em site/config.js, coloque o endereço em  email: ""
+  O endereço fica em site/config.js (campo email).
   No primeiro envio, o FormSubmit manda um e-mail de ativação.
   É só clicar em "Activate" uma vez.
 
 PENDÊNCIAS
-  - E-mail que recebe os formulários
+  - Ativar o FormSubmit: no primeiro envio, clicar em "Activate" no e-mail enviado a plenitacc@gmail.com
   - Lista completa de tratamentos (hoje: toxina botulínica, Lavieen, Zyon LED,
     faciais, corporais, pós-operatório)
   - Fotos profissionais reais da Dra. Priscila e da clínica

@@ -2,14 +2,14 @@ window.SITE = {
   nome: "Dra. Priscila Lima Machado · Biomédica Esteta",
 
   whatsapp: {
-    numero: "5511973987449", // só dígitos
+    numero: "5519990023838", // só dígitos
     mensagem: "Olá, Dra. Priscila! Vim pelo site e gostaria de agendar uma avaliação.",
   },
 
   contato: {
-    // E-mail que recebe os formulários. Enquanto estiver vazio, os formulários
-    // abrem o WhatsApp já com a mensagem preenchida.
-    email: "",
+    // E-mail que recebe os formulários (via FormSubmit). No primeiro envio real,
+    // o FormSubmit manda um e-mail de ativação para este endereço: é preciso clicar em "Activate".
+    email: "plenitacc@gmail.com",
     // Opcional: chave do Web3Forms (https://web3forms.com). Se vazio, usa FormSubmit.
     web3formsChave: "",
   },
