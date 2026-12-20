@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://plenitabemestar.com.br/sitemap.xml
